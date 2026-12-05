@@ -1,17 +1,9 @@
 # Quarantine 15: Mutant Outbreak
 
-A mobile survival game set during a mutant outbreak.
+A mobile survival action game set during a mutant outbreak.
 
-## Project overview
+![Quarantine 15: Mutant Outbreak gameplay preview](assets/quarantine-15-demo.png)
 
-- **Platform:** Android
-- **Genre:** Survival action
-- **Availability:** No public build is linked yet.
-
-## Demo and screenshots
-
-A public demo and approved screenshots are not available yet.
-
----
-
-This repository is a portfolio page only. The commercial game source, production assets, and internal release documentation remain private.
+**Platform:** Android  
+**Demo:** Screenshot preview only  
+**Source:** Private. This repository contains a portfolio preview only.
